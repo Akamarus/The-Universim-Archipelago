@@ -311,6 +311,10 @@ public sealed class ArchipelagoGateway : IArchipelagoGateway, IDisposable
         lock (_sync)
         {
             session = RequireAuthenticatedSession();
+            var login = _stateMachine.Current.Login;
+            if (login == null || (login.SlotData.TryGetValue("energy_link", out var setting)
+                                   && setting?.ToString() != "1"))
+                throw new InvalidOperationException("EnergyLink disabled for this slot.");
             if (_stateMachine.Current.SessionEpoch != epoch) throw new InvalidOperationException();
         }
         string key = "EnergyLink" + session.ConnectionInfo.Team;

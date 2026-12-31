@@ -3,3 +3,4 @@ game: The Universim
 The Universim:
   goal: generate_electricity
   pacing: sync
+  energy_link: true

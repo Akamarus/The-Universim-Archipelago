@@ -382,6 +382,7 @@ internal sealed partial class ClientCompositionRoot
                 owner._notices.Clear();
                 owner.Notice((_connectedOnce?"Reconnected":"Connected")+" as "+_slot+
                     $"  |  {state.Login.CheckedLocations.Count} checks, {state.Login.Inventory.Items.Count} items");
+                ConfigureEnergy(state.Login.SlotData);
                 _connectedOnce=true;
                 _checked.Clear();
                 _checked.UnionWith(state.Login.CheckedLocations);

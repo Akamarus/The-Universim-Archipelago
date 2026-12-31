@@ -5,6 +5,10 @@ on the main menu. Wait for Connected, then start a new standard planet.
 Keep a separate planet for each seed and slot. Only load that planet after
 connecting to its room. Use a fresh planet and a new room for the launch goal.
 
+## EnergyLink
+
+New rooms enable EnergyLink by default. Set energy_link to false to disable it for your slot before generation. With sharing enabled, F6 lets you pause transfers. After generating electricity, your town shares charge above 80% and requests power below 20% from the team pool. Only active, finished batteries with water count. The town can transfer up to 100 units every 10 real seconds.
+
 ## Pacing
 
 | Pacing | Refining | Extraction | Building wear |

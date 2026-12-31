@@ -3,6 +3,17 @@ from ..catalog import addressable_locations, addressable_items
 from ..rules import requirements
 
 class SharedOpeningMixin:
+    def test_energy_link_defaults_on_independent_of_pacing(self):
+        from ..options import EnergyLink, Pacing
+        self.assertEqual(self.world.fill_slot_data()["energy_link"], 1)
+        for mode in ("standard", "sync", "custom"):
+            self.world.options.pacing = Pacing.from_any(mode)
+            for enabled in (False, True):
+                self.world.options.energy_link = EnergyLink.from_any(enabled)
+                slot = self.world.fill_slot_data()
+                self.assertEqual(slot["energy_link"], int(enabled))
+                self.assertEqual(slot["pacing"], self.world.options.pacing.value)
+
     def test_no_checks_needed_for_water(self):
         from BaseClasses import CollectionState
         state = CollectionState(self.multiworld)

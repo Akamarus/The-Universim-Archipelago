@@ -3,3 +3,4 @@ game: The Universim
 The Universim:
   goal: launch_rocket
   pacing: sync
+  energy_link: true

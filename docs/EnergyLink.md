@@ -1,8 +1,10 @@
 # EnergyLink preview for 0.5.3
 
-Use the regular 0.5.3 APWorld and tracker. Install the preview ZIP like the normal mod with the game closed. Replace the plugin and helper together. The preview keeps the 0.5.3 version number.
+Use the preview APWorld when generating the room and the matching preview mod to play. The 0.5.3 tracker still works. With the game closed, update both the plugin and the helper. The preview keeps the 0.5.3 version number.
 
-After connecting and loading a planet, open **F6 > EnergyLink** and switch **Automatic sharing** on. It starts off each session. Everyone on the same AP team shares one pool, even across games.
+EnergyLink is on by default for new rooms. Set `energy_link: false` under `The Universim:` before generation to disable all transfers for your slot. The setting is independent of pacing.
+
+Open **F6 > EnergyLink** to pause or resume sharing. Automatic reconnects keep your choice. Older rooms without this setting start with sharing off and allow manual opt-in. Everyone on the same AP team shares one pool, even across games.
 
 You need a finished, active battery with water and at least one real generator output on this planet. Imported power cannot earn the electricity goal.
 

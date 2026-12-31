@@ -17,6 +17,7 @@ Launch your first colony rocket for the full game (316 checks), or generate elec
 
 | Option | Values | What it does |
 | --- | --- | --- |
+| `energy_link` | `true` (default), `false` | Share surplus battery power above 80% and request power below 20% after your first generator output. |
 | `goal` | `launch_rocket` (default) | Launch your first colony rocket from your home planet. No landing required. |
 | `goal` | `generate_electricity` | Get any generator producing power. Give it a battery or something to power. |
 | `pacing` | `standard` (default) | Use the normal AP rates. |

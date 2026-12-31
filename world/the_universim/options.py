@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from Options import PerGameCommonOptions, Range, Choice
+from Options import PerGameCommonOptions, Range, Choice, DefaultOnToggle
 
 class ResearchPercent(Range):
     """Percentage of vanilla duration before clamping. Zero completes on the next simulation tick."""
@@ -62,6 +62,12 @@ class Goal(Choice):
     option_launch_rocket = 1
     default = 1
 
+class EnergyLink(DefaultOnToggle):
+    """Automatically share surplus battery power with teammates after generating power.
+    Disable to prevent both deposits and withdrawals for this slot."""
+    display_name = "EnergyLink"
+
+
 class Pacing(Choice):
     """Standard uses the original AP defaults. Sync accelerates refining and extraction
     and reduces building wear. Custom uses the advanced percentages and research times.
@@ -77,6 +83,7 @@ class Pacing(Choice):
 class TheUniversimOptions(PerGameCommonOptions):
     goal: Goal
     pacing: Pacing
+    energy_link: EnergyLink
     research_percent: ResearchPercent
     research_cap: ResearchCap
     research_floor: ResearchFloor
@@ -90,7 +97,7 @@ class TheUniversimOptions(PerGameCommonOptions):
     faith: Faith
 
 
-RATES = tuple(k for k in TheUniversimOptions.__annotations__ if k not in ("goal", "pacing"))
+RATES = tuple(k for k in TheUniversimOptions.__annotations__ if k not in ("goal", "pacing", "energy_link"))
 STANDARD = {k: TheUniversimOptions.type_hints[k].default for k in RATES}
 SYNC = {**STANDARD, "refining": 500, "extraction": 300, "decay": 25}
 

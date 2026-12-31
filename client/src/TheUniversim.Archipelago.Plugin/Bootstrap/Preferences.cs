@@ -110,7 +110,8 @@ internal sealed partial class ClientCompositionRoot
         {
             if (_play != null && _play.Online && _worldEpoch.IsActive)
             {
-                if (Row("Automatic sharing",_play.EnergyEnabled ? "On" : "Off"))
+                if (!_play.EnergyAllowed) GUI.Label(new Rect(x+15,y,width-30,32),"Disabled by this slot’s YAML.",text);
+                else if (Row("Automatic sharing",_play.EnergyEnabled ? "On" : "Off"))
                     _play.EnergyEnabled = !_play.EnergyEnabled;
             }
             else GUI.Label(new Rect(x+15,y,width-30,32),"Connect and load your planet to enable.",text);

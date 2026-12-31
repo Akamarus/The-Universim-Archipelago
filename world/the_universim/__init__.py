@@ -55,6 +55,7 @@ class TheUniversimWorld(World):
             "enabled_categories": ["research","building","population","production","civilization"],
             "goal": "launch_rocket" if self.rocket else "generate_electricity",
             "rocket_goal": int(self.rocket),
+            "energy_link": int(self.options.energy_link.value),
             **resolved_pacing(self.options),
             "compatibility_policy": "exact_catalog",
         }

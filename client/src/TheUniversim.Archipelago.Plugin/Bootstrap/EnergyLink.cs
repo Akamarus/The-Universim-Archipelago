@@ -12,14 +12,24 @@ internal sealed partial class ClientCompositionRoot
     {
         private readonly EnergyBudget _energy = new();
         private bool _energyBusy;
+        internal bool EnergyAllowed { get; private set; }
         internal bool EnergyEnabled { get; set; }
+
+        private void ConfigureEnergy(IReadOnlyDictionary<string, object> slot)
+        {
+            // Legacy rooms retain the original preview's manual opt-in.
+            bool configured = slot.TryGetValue("energy_link", out var value);
+            EnergyAllowed = !configured || value?.ToString() == "1";
+            if (!_connectedOnce) EnergyEnabled = configured && EnergyAllowed;
+            if (!EnergyAllowed) EnergyEnabled = false;
+        }
         private string _energyState = "Waiting for next tick.";
         private string _lastTransfer = "";
         internal string EnergyStatus => !EnergyEnabled ? "Off" : _energyState + "\n" + _lastTransfer;
 
         private void TickEnergy()
         {
-            if (_energyBusy || ResearchHooks.Rules != _rules) return;
+            if (!EnergyAllowed || !EnergyEnabled || !_online || _energyBusy || ResearchHooks.Rules != _rules) return;
             if (!_rules.Powered) { _energyState = "Generate electricity first."; return; }
             var game = GameInfo.Instance;
             if (game == null || game.IsGamePaused || game.Status != GameInfo.StatusType.RUNNING) return;
