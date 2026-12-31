@@ -1,33 +1,23 @@
-# The Universim client and APWorld 0.5.3
+# The Universim Archipelago
 
-[Setup, pacing and controls](world/the_universim/docs/setup_en.md)
+Launch your first colony rocket for the full game (316 checks), or generate electricity for a shorter run (126 checks). I use Sync pacing for multiplayer.
 
-Choose standard, sync or custom pacing in your YAML. Use Settings on the login panel or F6 during play for local preferences and room rates.
+## Install on Windows
 
-The default launch_rocket goal has 316 checks through the first home-planet colony rocket departure. The generate_electricity option keeps the 126-check opening. Both start with Primitive Tools, Pump, Well and Lightning. Use a new seed and planet for launch. Replace the plugin, core library and connection helper together. The 4–6 hour target still needs live validation. Shared opening items may be in any player’s world. UT reads the game APWorld with the supplied tracker extension.
+1. Close the game and download [Universim-Mod-0.5.3.zip](https://github.com/Akamarus/The-Universim-Archipelago/releases/download/v0.5.3/Universim-Mod-0.5.3.zip). BepInEx and .NET are included.
+2. In Steam, right-click **The Universim → Manage → Browse local files**.
+3. Open the ZIP and drag everything inside it into that folder, alongside `The Universim.exe`.
+4. Start the game and connect from the Archipelago panel. Wait for **Connected**, then start a new standard planet. Give each seed its own save and reconnect before loading it.
 
-Native saves include permanent bonuses. Keep the matching local records in
-BepInEx/config/UniversimAP-Rewards with your saves. Renaming or moving a save
-or changing its timestamp can break replay protection. Use the same seed
-and slot every time. Old practice saves and seeds are separate.
+**Already using BepInEx 5?** In step 3, open `BepInEx` inside the ZIP and copy just `plugins` and `UniversimAP-040` into your existing `BepInEx` folder.
 
-## Development
+**F6** opens settings. **F9** opens the in-game tracker. **F10** switches tabs.
 
-Build the UniversimAP.Host project in Release and place its net8.0 output
-in BepInEx/UniversimAP-040, outside the plugins folder. The client needs
-.NET 8 for the helper. Keep the APWorld and game client versions together.
+## Hosting and Universal Tracker
 
-- The catalogs are world/the_universim/data/sync.json and rocket.json. The original
-  catalog.json and its loader remain as regression fixtures. The live loader
-  is SyncRules.Load. The plugin and APWorld validate the digest for the selected goal.
-- Run python tools/build_sync.py followed by python tools/build_rocket.py to rebuild both catalogs from the reviewed
-  tree and definitions. Keep the tree order stable to preserve location IDs.
-- Run python tools/package_sync.py the_universim.apworld to package the world.
-- Run python tools/package_tracker.py path/to/original/tracker.apworld path/to/new/tracker.apworld with Universal Tracker 0.2.32. Use the local tracker alongside the game APWorld.
-- Set UNIVERSIM_MANAGED_DIR to the installed game's The Universim_Data/Managed
-  folder and run dotnet test client -c Release. The plugin outputs to
-  client/src/TheUniversim.Archipelago.Plugin/bin/Release/netstandard2.0.
-- The older compatibility documents and prototype tests describe original
-  development. Use contracts/the-universim-1.1.16.49201.json for this build.
-  The version check is deliberately exact. Do not ship game assemblies.
+- **Hosts** need [the_universim.apworld](https://github.com/Akamarus/The-Universim-Archipelago/releases/download/v0.5.3/the_universim.apworld) in `custom_worlds` and Archipelago 0.6.7 or newer.
+- **Optional UT** uses that same APWorld plus [tracker.apworld](https://github.com/Akamarus/The-Universim-Archipelago/releases/download/v0.5.3/tracker.apworld) in `custom_worlds`. Keep only one copy of UT installed. Put your slot file in `Players` and open **Universal Tracker** from the launcher.
 
+[Example YAML](https://github.com/Akamarus/The-Universim-Archipelago/releases/download/v0.5.3/TheUniversim.yaml) · [Gameplay guide](https://github.com/Akamarus/The-Universim-Archipelago/blob/main/world/the_universim/docs/setup_en.md)
+
+Built for The Universim **1.1.16.49201** on Steam (Windows x64). The optional tracker is a modified version of [FarisTheAncient’s Universal Tracker 0.2.32](https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_v0.2.32).

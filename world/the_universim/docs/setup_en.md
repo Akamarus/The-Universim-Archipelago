@@ -5,17 +5,7 @@ on the main menu. Wait for Connected, then start a new standard planet.
 Keep a separate planet for each seed and slot. Only load that planet after
 connecting to its room. Use a fresh planet and a new room for the launch goal.
 
-## Choose a goal and pacing
-
-Use the same slot name in the YAML, the mod and Universal Tracker. Keep it to 16 characters or fewer.
-
-```yaml
-name: Player
-game: The Universim
-The Universim:
-  goal: launch_rocket
-  pacing: sync
-```
+## Pacing
 
 | Pacing | Refining | Extraction | Building wear |
 | --- | ---: | ---: | ---: |
