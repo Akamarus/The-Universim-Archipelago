@@ -13,6 +13,37 @@ Launch your first colony rocket for the full game (316 checks), or generate elec
 
 **F6** opens settings. **F9** opens the in-game tracker. **F10** switches tabs.
 
+## YAML options
+
+| Option | Values | What it does |
+| --- | --- | --- |
+| `goal` | `launch_rocket` (default) | Launch your first colony rocket from your home planet. No landing required. |
+| `goal` | `generate_electricity` | Get any generator producing power. Give it a battery or something to power. |
+| `pacing` | `standard` (default) | Use the normal AP rates. |
+| `pacing` | `sync` | Faster production and less building wear. This is what I use in the example. |
+| `pacing` | `custom` | Start with Standard and change just the rates you want. |
+
+<details>
+<summary>Custom rates and research times</summary>
+
+Use plain numbers under `The Universim:`. For percentages, `100` means vanilla speed. Sync ignores individual overrides. Changing a rate on Standard switches it to Custom.
+
+| Option | Range | Standard | Sync | What it changes |
+| --- | ---: | ---: | ---: | --- |
+| `research_percent` | 0–100 | 10 | 10 | Percent of normal research time. Zero finishes on the next tick. |
+| `research_floor` | 0–20 | 2 | 2 | Minimum seconds per technology, limited by the cap. |
+| `research_cap` | 0–3600 | 20 | 20 | Maximum seconds per technology. Zero removes the cap. |
+| `construction` | 25–1000 | 500 | 500 | Construction speed |
+| `gathering` | 25–1000 | 300 | 300 | Resource gathering speed |
+| `refining` | 25–1000 | 300 | 500 | Refinery production speed |
+| `extraction` | 25–1000 | 100 | 300 | Mining speed. Deposits stay the same size. |
+| `maturation` | 25–1000 | 300 | 300 | How fast Nuggets grow up |
+| `movement` | 25–300 | 200 | 200 | Nugget movement speed |
+| `decay` | 0–200 | 50 | 25 | Building wear. Lower means less damage. |
+| `faith` | 25–1000 | 300 | 300 | Faith generation |
+
+</details>
+
 ## Hosting and Universal Tracker
 
 - **Hosts** need [the_universim.apworld](https://github.com/Akamarus/The-Universim-Archipelago/releases/download/v0.5.3/the_universim.apworld) in `custom_worlds` and Archipelago 0.6.7 or newer.
