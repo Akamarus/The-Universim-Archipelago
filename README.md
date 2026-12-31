@@ -15,7 +15,7 @@ Launch your first colony rocket for the full game (316 checks), or generate elec
 
 ## EnergyLink
 
-[EnergyLink](docs/EnergyLink.md) is on by default in new rooms. Use **F6 > EnergyLink** to pause sharing. I tested the transfers on a local AP server with simulated batteries. Live battery transfers in the game still need testing.
+[EnergyLink](docs/EnergyLink.md) is on by default in new rooms. Use **F6 > EnergyLink** to pause sharing. I tested EnergyLink in game with two batteries, a wind turbine and a simulated teammate. Every transfer matched the balance recorded by the AP server.
 
 ## YAML options
 
