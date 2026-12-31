@@ -1,0 +1,53 @@
+{
+  "catalog_version": 1,
+  "game": "The Universim",
+  "id_status": "provisional",
+  "capabilities": [
+    "research.recreation"
+  ],
+  "items": [
+    {
+      "kind": "addressable",
+      "id": 35272001,
+      "ap_name": "Recreation Knowledge",
+      "classification": "progression",
+      "capability": "research.recreation",
+      "progressive_level": 1,
+      "pool_count": 1,
+      "duplicate_behavior": "no_effect",
+      "release_tier": "prototype"
+    },
+    {
+      "kind": "event",
+      "id": null,
+      "ap_name": "Victory",
+      "classification": "progression",
+      "release_tier": "prototype"
+    }
+  ],
+  "locations": [
+    {
+      "kind": "addressable",
+      "id": 35273001,
+      "ap_name": "Primitive Tools",
+      "category": "research",
+      "era": "stone",
+      "game_id": "Primitive Tools",
+      "detector": "research_completed",
+      "requires": [],
+      "release_tier": "prototype"
+    },
+    {
+      "kind": "event",
+      "id": null,
+      "ap_name": "Prototype Complete",
+      "category": "event",
+      "era": "stone",
+      "detector": "generation_event",
+      "requires": [
+        "research.recreation"
+      ],
+      "release_tier": "prototype"
+    }
+  ]
+}

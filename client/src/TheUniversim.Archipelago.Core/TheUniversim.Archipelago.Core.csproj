@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\..\world\the_universim\data\sync.json" LogicalName="Sync.json" />
+    <EmbeddedResource Include="..\..\..\world\the_universim\data\rocket.json" LogicalName="Rocket.json" />
+    <AssemblyMetadata Include="LegacyCatalogSha256" Value="4545E86A8F57BE05D7BD436C76418FAEA156C2BBEC89DC3367A69467F8119706" />
+    <EmbeddedResource Include="..\..\..\world\the_universim\data\catalog.json"
+                      LogicalName="TheUniversim.Archipelago.Catalog.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" />
+  </ItemGroup>
+
+</Project>
+

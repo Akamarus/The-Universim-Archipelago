@@ -1,0 +1,12 @@
+<Project>
+  <Target Name="ValidateUniversimManagedDirectory"
+          BeforeTargets="ResolveReferences"
+          Condition="'$(RequiresUniversimManagedDir)' == 'true'">
+    <Error Condition="'$(UNIVERSIM_MANAGED_DIR)' == ''"
+           Text="UNIVERSIM_MANAGED_DIR must point to The Universim_Data\Managed for Plugin and Contract builds." />
+    <Error Condition="'$(UNIVERSIM_MANAGED_DIR)' != '' and !Exists('$(UNIVERSIM_MANAGED_DIR)\Assembly-CSharp.dll')"
+           Text="UNIVERSIM_MANAGED_DIR does not contain Assembly-CSharp.dll: $(UNIVERSIM_MANAGED_DIR)" />
+    <Error Condition="'$(UNIVERSIM_MANAGED_DIR)' != '' and !Exists('$(UNIVERSIM_MANAGED_DIR)\UnityEngine.CoreModule.dll')"
+           Text="UNIVERSIM_MANAGED_DIR does not contain UnityEngine.CoreModule.dll: $(UNIVERSIM_MANAGED_DIR)" />
+  </Target>
+</Project>

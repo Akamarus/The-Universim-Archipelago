@@ -1,0 +1,39 @@
+{
+  "contractVersion": 1,
+  "gameVersion": "The Universim 1.0.02.48225 (Steam build 16850856)",
+  "steamAppId": 352720,
+  "steamDepotId": 352721,
+  "steamDepotManifest": "8075038928788057442",
+  "unityVersion": "2019.4.31.12409535",
+  "architecture": "x64",
+  "assemblies": [
+    {
+      "file": "Assembly-CSharp.dll",
+      "sha256": "728086B958C80BA70BCAF47DEA616FC82A5EBE6E7519AAD9CDA10CF6ACDDF452"
+    },
+    {
+      "file": "Assembly-CSharp-firstpass.dll",
+      "sha256": "2A97D0210D1C557A56EC907527459A0FF65C06A3615ED4AC353FE25CA1E36F8D"
+    },
+    {
+      "file": "UnityEngine.dll",
+      "sha256": "03C9B6A836B4C01BDD655D59351EFCB0A4C64F0BD5E291A77460147E889D056C"
+    },
+    {
+      "file": "UnityEngine.CoreModule.dll",
+      "sha256": "772B64EF74ABB26A97F34973780011B9C632908C2EA8EFA977556D3F53F45D27"
+    },
+    {
+      "file": "UnityEngine.UI.dll",
+      "sha256": "092484224AA0BEBBE687960F39F6FCA79AEC303F7186BBEDCDBAB3080603C73C"
+    },
+    {
+      "file": "mscorlib.dll",
+      "sha256": "6B226D4B6BC520438F81A45CB478B0D13D2187ED679936BF9A2B82978198511C"
+    },
+    {
+      "file": "netstandard.dll",
+      "sha256": "FADA723DE68ECA78DC6E4279EBF1C886810DCD7B4A970290CB7AC068EF04B766"
+    }
+  ]
+}

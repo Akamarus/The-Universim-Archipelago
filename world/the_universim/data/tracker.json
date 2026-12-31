@@ -1,0 +1,1772 @@
+{
+  "Water Pump - Upgrade 3": [
+    "Build Water Pump",
+    "Geology",
+    "Hydrology",
+    "Waterworks & Boreholes",
+    "Produce 1 Glass",
+    "Produce 1 Steel",
+    "Produce 1 Electronics"
+  ],
+  "Water Pump - Upgrade 4": [
+    "Build Water Pump",
+    "Geology",
+    "Hydrology",
+    "Waterworks & Boreholes",
+    "Acoustic nanotube technology",
+    "Produce 1 Steel",
+    "Produce 1 Electronics",
+    "Produce 1 Plastic"
+  ],
+  "Well - Upgrade 2": [
+    "Build Well",
+    "Hydrology",
+    "Waterworks & Boreholes",
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron"
+  ],
+  "Well - Upgrade 3": [
+    "Build Well",
+    "Hydrology",
+    "Waterworks & Boreholes",
+    "Acoustic nanotube technology",
+    "Produce 1 Electronics",
+    "Produce 1 Plastic"
+  ],
+  "Farm - Upgrade 3": [
+    "Build Farm",
+    "Botany",
+    "Pesticides & Fertilizer",
+    "Hydroponics",
+    "Produce 1 Glass",
+    "Produce 1 Steel",
+    "Produce 1 Electronics"
+  ],
+  "Warehouse - Upgrade 3": [
+    "Build Warehouse",
+    "Stockpiling",
+    "Organized Storage",
+    "Capacity Planning",
+    "Produce 1 Glass",
+    "Produce 1 Cement",
+    "Produce 1 Steel",
+    "Produce 1 Electronics"
+  ],
+  "Hospital - Upgrade 3": [
+    "Build Hospital",
+    "Biology",
+    "Medical Enlightenment",
+    "Medical Ethics",
+    "Produce 1 Plank",
+    "Produce 1 Glass",
+    "Produce 1 Steel"
+  ],
+  "Fishing Pier - Upgrade 3": [
+    "Build Fishing Pier",
+    "Lures & Caulking",
+    "Fishing Nets",
+    "Motorization",
+    "Produce 1 Plank",
+    "Produce 1 Steel"
+  ],
+  "Engineers Hut - Upgrade 3": [
+    "Build Engineers Hut",
+    "Mathematics",
+    "Engineering",
+    "Aerospace Engineering",
+    "Produce 1 Glass",
+    "Produce 1 Steel",
+    "Produce 1 Plastic"
+  ],
+  "Battery - Upgrade 1": [
+    "Build Battery",
+    "Lithium-ion Battery",
+    "Produce 1 Glass",
+    "Produce 1 Steel",
+    "Produce 1 Electronics",
+    "Produce 1 Plastic"
+  ],
+  "Gas Mine - Upgrade 1": [
+    "Build Gas Mine",
+    "Hydraulic Fracturing",
+    "Produce 1 Cement",
+    "Produce 1 Steel",
+    "Produce 1 Electronics",
+    "Produce 1 Plastic"
+  ],
+  "Wood Refinery - Upgrade 1": [
+    "Build Wood Refinery",
+    "Autonomous Sawmill",
+    "Produce 1 Glass",
+    "Produce 1 Steel"
+  ],
+  "Stone Refinery - Upgrade 1": [
+    "Build Stone Refinery",
+    "Mechanized Stone Processing",
+    "Produce 1 Glass",
+    "Produce 1 Steel"
+  ],
+  "Glass Factory - Upgrade 1": [
+    "Build Glass Factory",
+    "Glass Factory",
+    "Produce 1 Plank",
+    "Produce 1 Steel",
+    "Produce 1 Electronics",
+    "Produce 1 Plastic"
+  ],
+  "School - Upgrade 1": [
+    "Build School",
+    "Tertiary Education",
+    "Produce 1 Plank",
+    "Produce 1 Glass",
+    "Produce 1 Steel"
+  ],
+  "Town Hall - Upgrade 1": [
+    "Build Town Hall",
+    "Government",
+    "Produce 1 Brick",
+    "Produce 1 Iron",
+    "Produce 1 Glass"
+  ],
+  "Primitive Tools": {
+    "any": [],
+    "all": []
+  },
+  "Water Wheel": {
+    "any": [
+      "Primitive Tools"
+    ],
+    "all": []
+  },
+  "Waterflow Study": {
+    "any": [
+      "Primitive Tools"
+    ],
+    "all": []
+  },
+  "Fire": {
+    "any": [
+      "Primitive Tools"
+    ],
+    "all": []
+  },
+  "Fishing": {
+    "any": [
+      "Fire"
+    ],
+    "all": []
+  },
+  "Leather Buckets": {
+    "any": [
+      "Waterflow Study"
+    ],
+    "all": []
+  },
+  "Oldowan Toolkit": {
+    "any": [
+      "Water Wheel"
+    ],
+    "all": []
+  },
+  "Primitive Cooking": {
+    "any": [
+      "Fire"
+    ],
+    "all": []
+  },
+  "Water Dowsing": {
+    "any": [
+      "Waterflow Study"
+    ],
+    "all": []
+  },
+  "Shamanism": {
+    "any": [
+      "Oldowan Toolkit"
+    ],
+    "all": []
+  },
+  "Storage Areas": {
+    "any": [
+      "Oldowan Toolkit"
+    ],
+    "all": []
+  },
+  "Well shaft formwork": {
+    "any": [
+      "Leather Buckets",
+      "Water Dowsing"
+    ],
+    "all": []
+  },
+  "Cooking Oils": {
+    "any": [
+      "Primitive Cooking"
+    ],
+    "all": []
+  },
+  "Cooking Utensils": {
+    "any": [
+      "Primitive Cooking"
+    ],
+    "all": []
+  },
+  "Town Hall": {
+    "any": [
+      "Storage Areas",
+      "Shamanism"
+    ],
+    "all": []
+  },
+  "Ancient Burial": {
+    "any": [
+      "Shamanism"
+    ],
+    "all": []
+  },
+  "Grass Weaving": {
+    "any": [
+      "Storage Areas"
+    ],
+    "all": []
+  },
+  "Agriculture": {
+    "any": [
+      "Town Hall"
+    ],
+    "all": []
+  },
+  "Calendar": {
+    "any": [
+      "Town Hall"
+    ],
+    "all": []
+  },
+  "Hunting": {
+    "any": [
+      "Town Hall"
+    ],
+    "all": []
+  },
+  "Ministry of Agriculture": {
+    "any": [
+      "Cooking Utensils"
+    ],
+    "all": [
+      "Town Hall"
+    ]
+  },
+  "Ministry of Water": {
+    "any": [
+      "Town Hall"
+    ],
+    "all": []
+  },
+  "Material Refinement": {
+    "any": [
+      "Hunting",
+      "Agriculture"
+    ],
+    "all": []
+  },
+  "Pulley System": {
+    "any": [
+      "Ministry of Water"
+    ],
+    "all": []
+  },
+  "Watchtowers": {
+    "any": [
+      "Hunting"
+    ],
+    "all": []
+  },
+  "Clothing": {
+    "any": [
+      "Hunting"
+    ],
+    "all": []
+  },
+  "Wood Oven": {
+    "any": [
+      "Primitive Cooking"
+    ],
+    "all": [
+      "Material Refinement"
+    ]
+  },
+  "A Dash of Lightning": {
+    "any": [
+      "Watchtowers"
+    ],
+    "all": []
+  },
+  "Culture": {
+    "any": [
+      "Material Refinement"
+    ],
+    "all": []
+  },
+  "Education": {
+    "any": [
+      "Material Refinement"
+    ],
+    "all": []
+  },
+  "Funerary practices": {
+    "any": [
+      "Ancient Burial"
+    ],
+    "all": [
+      "Material Refinement"
+    ]
+  },
+  "Heauge Mahscles": {
+    "any": [
+      "Watchtowers"
+    ],
+    "all": []
+  },
+  "Lures & Caulking": {
+    "any": [
+      "Town Hall"
+    ],
+    "all": [
+      "Material Refinement",
+      "Fishing"
+    ]
+  },
+  "Food Preservation": {
+    "any": [
+      "Wood Oven"
+    ],
+    "all": []
+  },
+  "Geology": {
+    "any": [
+      "Education"
+    ],
+    "all": []
+  },
+  "Group Meals": {
+    "any": [
+      "Culture"
+    ],
+    "all": []
+  },
+  "Mathematics": {
+    "any": [
+      "Education"
+    ],
+    "all": [
+      "Material Refinement"
+    ]
+  },
+  "Mortar & Pestle": {
+    "any": [
+      "Funerary practices"
+    ],
+    "all": []
+  },
+  "Recreation": {
+    "any": [
+      "Culture"
+    ],
+    "all": []
+  },
+  "Reinforced Shelter": {
+    "any": [
+      "Education"
+    ],
+    "all": []
+  },
+  "Tactical Evisceration": {
+    "any": [
+      "Lures & Caulking"
+    ],
+    "all": []
+  },
+  "Biology": {
+    "any": [
+      "Education"
+    ],
+    "all": []
+  },
+  "Boiled Water": {
+    "any": [
+      "Culture"
+    ],
+    "all": []
+  },
+  "Mining": {
+    "any": [
+      "Geology",
+      "Mathematics"
+    ],
+    "all": []
+  },
+  "Stockpiling": {
+    "any": [
+      "Reinforced Shelter"
+    ],
+    "all": [
+      "Material Refinement",
+      "Storage Areas"
+    ]
+  },
+  "Botany": {
+    "any": [
+      "Biology"
+    ],
+    "all": [
+      "Agriculture"
+    ]
+  },
+  "Divine Punishment": {
+    "any": [
+      "Mortar & Pestle"
+    ],
+    "all": []
+  },
+  "Ecology": {
+    "any": [
+      "Biology"
+    ],
+    "all": []
+  },
+  "Medical Diagnosis": {
+    "any": [
+      "Mortar & Pestle"
+    ],
+    "all": []
+  },
+  "Antiseptics": {
+    "any": [
+      "Biology"
+    ],
+    "all": []
+  },
+  "Quarries": {
+    "any": [
+      "Mining"
+    ],
+    "all": []
+  },
+  "Weightlifting": {
+    "any": [
+      "Stockpiling"
+    ],
+    "all": []
+  },
+  "Glassblowing": {
+    "any": [
+      "Mining"
+    ],
+    "all": []
+  },
+  "Endurance": {
+    "any": [
+      "Quarries"
+    ],
+    "all": []
+  },
+  "Footwear": {
+    "any": [
+      "Quarries"
+    ],
+    "all": []
+  },
+  "Oil Jacks": {
+    "any": [
+      "Glassblowing"
+    ],
+    "all": []
+  },
+  "Pyrology": {
+    "any": [
+      "Glassblowing"
+    ],
+    "all": []
+  },
+  "Electricity": {
+    "any": [
+      "Oil Jacks"
+    ],
+    "all": []
+  },
+  "Tudor Architecture": {
+    "any": [],
+    "all": []
+  },
+  "Blacksmith": {
+    "any": [
+      "Tudor Architecture"
+    ],
+    "all": []
+  },
+  "Hydrology": {
+    "any": [
+      "Tudor Architecture"
+    ],
+    "all": [
+      "Geology",
+      "Waterflow Study"
+    ]
+  },
+  "Round Cogs": {
+    "any": [
+      "Tudor Architecture"
+    ],
+    "all": []
+  },
+  "Telescopic Lenses": {
+    "any": [
+      "Tudor Architecture"
+    ],
+    "all": [
+      "Calendar"
+    ]
+  },
+  "Archimedean Screw": {
+    "any": [
+      "Round Cogs"
+    ],
+    "all": []
+  },
+  "Couriers": {
+    "any": [
+      "Hydrology",
+      "Blacksmith"
+    ],
+    "all": []
+  },
+  "Fishing Nets": {
+    "any": [
+      "Blacksmith"
+    ],
+    "all": [
+      "Lures & Caulking"
+    ]
+  },
+  "Wildlife management": {
+    "any": [
+      "Blacksmith"
+    ],
+    "all": [
+      "Hunting"
+    ]
+  },
+  "Logging": {
+    "any": [
+      "Blacksmith"
+    ],
+    "all": []
+  },
+  "Water Purification": {
+    "any": [
+      "Hydrology"
+    ],
+    "all": []
+  },
+  "Flint Daggers": {
+    "any": [
+      "Fishing Nets"
+    ],
+    "all": []
+  },
+  "Fortifications": {
+    "any": [
+      "Wildlife management"
+    ],
+    "all": [
+      "Watchtowers"
+    ]
+  },
+  "Government": {
+    "any": [
+      "Couriers"
+    ],
+    "all": [
+      "Town Hall"
+    ]
+  },
+  "Heavy Lifting": {
+    "any": [
+      "Logging"
+    ],
+    "all": []
+  },
+  "The Nugg Express": {
+    "any": [
+      "Couriers"
+    ],
+    "all": []
+  },
+  "Organized Storage": {
+    "any": [
+      "Couriers"
+    ],
+    "all": [
+      "Stockpiling"
+    ]
+  },
+  "Cement Mixing": {
+    "any": [
+      "Government"
+    ],
+    "all": []
+  },
+  "Ministry of Defense": {
+    "any": [
+      "Government"
+    ],
+    "all": []
+  },
+  "Ministry of Energy": {
+    "any": [
+      "Electricity"
+    ],
+    "all": [
+      "Government"
+    ]
+  },
+  "Power Naps": {
+    "any": [
+      "Government"
+    ],
+    "all": []
+  },
+  "Law Enforcement": {
+    "any": [
+      "Cement Mixing"
+    ],
+    "all": []
+  },
+  "Engineering": {
+    "any": [],
+    "all": [
+      "Mathematics"
+    ]
+  },
+  "Carriage House": {
+    "any": [
+      "Engineering"
+    ],
+    "all": [
+      "Town Hall"
+    ]
+  },
+  "Corbel Arch": {
+    "any": [
+      "Engineering"
+    ],
+    "all": []
+  },
+  "Ministry of Architecture": {
+    "any": [
+      "Engineering"
+    ],
+    "all": [
+      "Government"
+    ]
+  },
+  "Domestication": {
+    "any": [
+      "Carriage House"
+    ],
+    "all": []
+  },
+  "Gunpowder": {
+    "any": [
+      "Carriage House"
+    ],
+    "all": [
+      "Fortifications"
+    ]
+  },
+  "Pesticides & Fertilizer": {
+    "any": [
+      "Carriage House"
+    ],
+    "all": [
+      "Botany",
+      "Wood Oven"
+    ]
+  },
+  "Medical Enlightenment": {
+    "any": [
+      "Pesticides & Fertilizer",
+      "Gunpowder"
+    ],
+    "all": [
+      "Biology"
+    ]
+  },
+  "Entertainment": {
+    "any": [
+      "Medical Enlightenment"
+    ],
+    "all": []
+  },
+  "Graveyards": {
+    "any": [
+      "Medical Enlightenment"
+    ],
+    "all": [
+      "Funerary practices"
+    ]
+  },
+  "Penicillin": {
+    "any": [
+      "Medical Enlightenment"
+    ],
+    "all": []
+  },
+  "Industrialisation": {
+    "any": [
+      "Entertainment"
+    ],
+    "all": []
+  },
+  "Ministry of Entertainment": {
+    "any": [
+      "Entertainment"
+    ],
+    "all": [
+      "Government"
+    ]
+  },
+  "Ministry of Health": {
+    "any": [
+      "Penicillin"
+    ],
+    "all": [
+      "Government"
+    ]
+  },
+  "Commercialized Steelmaking": {
+    "any": [
+      "Industrialisation"
+    ],
+    "all": []
+  },
+  "Autonomous Sawmill": {
+    "any": [
+      "Commercialized Steelmaking"
+    ],
+    "all": []
+  },
+  "Cement": {
+    "any": [
+      "Commercialized Steelmaking"
+    ],
+    "all": []
+  },
+  "Mechanized Stone Processing": {
+    "any": [
+      "Commercialized Steelmaking"
+    ],
+    "all": []
+  },
+  "Cable-Stayed Bridge": {
+    "any": [
+      "Cement"
+    ],
+    "all": [
+      "Corbel Arch"
+    ]
+  },
+  "Electronics": {
+    "any": [
+      "Autonomous Sawmill",
+      "Mechanized Stone Processing"
+    ],
+    "all": []
+  },
+  "Waterworks & Boreholes": {
+    "any": [
+      "Commercialized Steelmaking"
+    ],
+    "all": [
+      "Hydrology",
+      "Electronics"
+    ]
+  },
+  "Wireless Telegraphy": {
+    "any": [
+      "Electronics"
+    ],
+    "all": [
+      "Commercialized Steelmaking",
+      "Telescopic Lenses"
+    ]
+  },
+  "Police Radio": {
+    "any": [
+      "Wireless Telegraphy"
+    ],
+    "all": [
+      "Law Enforcement"
+    ]
+  },
+  "Surface-to-Air Missiles (SAM)": {
+    "any": [
+      "Wireless Telegraphy"
+    ],
+    "all": [
+      "Fortifications"
+    ]
+  },
+  "Tertiary Education": {
+    "any": [
+      "Surface-to-Air Missiles (SAM)"
+    ],
+    "all": []
+  },
+  "Digital Administration": {
+    "any": [
+      "Tertiary Education"
+    ],
+    "all": [
+      "Commercialized Steelmaking",
+      "Government"
+    ]
+  },
+  "Ministry of Education": {
+    "any": [
+      "Tertiary Education"
+    ],
+    "all": [
+      "Government"
+    ]
+  },
+  "Modern Chemistry": {
+    "any": [
+      "Tertiary Education"
+    ],
+    "all": []
+  },
+  "Distribution Logistics": {
+    "any": [
+      "Digital Administration"
+    ],
+    "all": []
+  },
+  "Oil Refinement": {
+    "any": [
+      "Modern Chemistry"
+    ],
+    "all": []
+  },
+  "Phlogiston Theory": {
+    "any": [
+      "Modern Chemistry"
+    ],
+    "all": [
+      "Pyrology"
+    ]
+  },
+  "Plastic": {
+    "any": [
+      "Modern Chemistry"
+    ],
+    "all": []
+  },
+  "Fire Retardant Materials": {
+    "any": [
+      "Phlogiston Theory"
+    ],
+    "all": []
+  },
+  "Gene Splicing": {
+    "any": [
+      "Oil Refinement"
+    ],
+    "all": []
+  },
+  "Modern Warfare": {
+    "any": [
+      "Plastic"
+    ],
+    "all": [
+      "Blacksmith"
+    ]
+  },
+  "Thermal Intervention": {
+    "any": [
+      "Oil Refinement"
+    ],
+    "all": [
+      "Commercialized Steelmaking"
+    ]
+  },
+  "Garage": {
+    "any": [
+      "Thermal Intervention"
+    ],
+    "all": [
+      "Carriage House"
+    ]
+  },
+  "Military Vehicles": {
+    "any": [
+      "Modern Warfare"
+    ],
+    "all": []
+  },
+  "Nitroglycerin": {
+    "any": [
+      "Modern Warfare"
+    ],
+    "all": []
+  },
+  "Conveyor Belts": {
+    "any": [
+      "Garage"
+    ],
+    "all": [
+      "Couriers"
+    ]
+  },
+  "Fortified Bunker": {
+    "any": [
+      "Military Vehicles"
+    ],
+    "all": []
+  },
+  "Capacity Planning": {
+    "any": [
+      "Conveyor Belts"
+    ],
+    "all": [
+      "Organized Storage"
+    ]
+  },
+  "Medical Ethics": {
+    "any": [
+      "Fortified Bunker"
+    ],
+    "all": [
+      "Medical Enlightenment"
+    ]
+  },
+  "Motorization": {
+    "any": [
+      "Medical Ethics"
+    ],
+    "all": [
+      "Fishing Nets"
+    ]
+  },
+  "Vibro Blade": {
+    "any": [
+      "Medical Ethics"
+    ],
+    "all": [
+      "Wildlife management"
+    ]
+  },
+  "Factory Farming": {
+    "any": [
+      "Motorization"
+    ],
+    "all": [
+      "Domestication"
+    ]
+  },
+  "Glass Factory": {
+    "any": [
+      "Motorization"
+    ],
+    "all": []
+  },
+  "Lithium-ion Battery": {
+    "any": [
+      "Motorization"
+    ],
+    "all": [
+      "Electricity"
+    ]
+  },
+  "Hydroponics": {
+    "any": [
+      "Glass Factory",
+      "Lithium-ion Battery"
+    ],
+    "all": [
+      "Hydrology"
+    ]
+  },
+  "Business Revamp": {
+    "any": [],
+    "all": [
+      "Recreation"
+    ]
+  },
+  "Cineplex": {
+    "any": [
+      "Business Revamp"
+    ],
+    "all": []
+  },
+  "Delicacies": {
+    "any": [
+      "Business Revamp"
+    ],
+    "all": [
+      "Pesticides & Fertilizer"
+    ]
+  },
+  "Gaseous Locomotion": {
+    "any": [
+      "Business Revamp"
+    ],
+    "all": []
+  },
+  "Unobtanium Studies": {
+    "any": [
+      "Business Revamp"
+    ],
+    "all": []
+  },
+  "Aerospace Engineering": {
+    "any": [
+      "Unobtanium Studies"
+    ],
+    "all": [
+      "Engineering"
+    ]
+  },
+  "Nuggetoid Factory": {
+    "any": [
+      "Unobtanium Studies"
+    ],
+    "all": []
+  },
+  "Active Optics": {
+    "any": [
+      "Aerospace Engineering"
+    ],
+    "all": []
+  },
+  "Aerial Commerce": {
+    "any": [
+      "Aerospace Engineering"
+    ],
+    "all": []
+  },
+  "Builder Bot": {
+    "any": [
+      "Nuggetoid Factory"
+    ],
+    "all": []
+  },
+  "INM- B#1": {
+    "any": [
+      "Nuggetoid Factory"
+    ],
+    "all": []
+  },
+  "Pneumatic Tubes": {
+    "any": [
+      "Aerospace Engineering"
+    ],
+    "all": []
+  },
+  "Astral Lens Enhancement": {
+    "any": [
+      "Active Optics"
+    ],
+    "all": []
+  },
+  "Luminar Insight Module": {
+    "any": [
+      "Active Optics"
+    ],
+    "all": []
+  },
+  "Lunar Colony": {
+    "any": [
+      "Active Optics"
+    ],
+    "all": []
+  },
+  "Precision Targeting Systems": {
+    "any": [
+      "Builder Bot"
+    ],
+    "all": []
+  },
+  "Aerospace": {
+    "any": [
+      "Lunar Colony"
+    ],
+    "all": []
+  },
+  "Planetary Engineering": {
+    "any": [
+      "Aerospace"
+    ],
+    "all": []
+  },
+  "Atmospheric Water Harvester": {
+    "any": [
+      "Planetary Engineering"
+    ],
+    "all": []
+  },
+  "Aero-Infusion": {
+    "any": [
+      "Aerospace"
+    ],
+    "all": []
+  },
+  "Transportation Pods": {
+    "any": [
+      "Aerospace"
+    ],
+    "all": []
+  },
+  "Cloud Seeding": {
+    "any": [
+      "Planetary Engineering"
+    ],
+    "all": []
+  },
+  "Cryogenic Distillation": {
+    "any": [
+      "Aero-Infusion"
+    ],
+    "all": []
+  },
+  "Hydraulic Fracturing": {
+    "any": [
+      "Planetary Engineering"
+    ],
+    "all": [
+      "Mining"
+    ]
+  },
+  "Hyperspace Propulsion": {
+    "any": [
+      "Transportation Pods"
+    ],
+    "all": []
+  },
+  "Multilayer filter stacking": {
+    "any": [
+      "Aero-Infusion"
+    ],
+    "all": []
+  },
+  "Acoustic nanotube technology": {
+    "any": [
+      "Cryogenic Distillation"
+    ],
+    "all": [
+      "Waterworks & Boreholes"
+    ]
+  },
+  "Minister of Environment": {
+    "any": [
+      "Multilayer filter stacking"
+    ],
+    "all": [
+      "Government"
+    ]
+  },
+  "Minister of Space": {
+    "any": [
+      "Atmospheric Water Harvester"
+    ],
+    "all": [
+      "Government",
+      "Transportation Pods"
+    ]
+  },
+  "Remnant Recovery Protocol": {
+    "any": [
+      "Hydraulic Fracturing"
+    ],
+    "all": []
+  },
+  "Cosmic Alchemy": {
+    "any": [
+      "Remnant Recovery Protocol"
+    ],
+    "all": []
+  },
+  "Infinite Aquifers": {
+    "any": [
+      "Acoustic nanotube technology"
+    ],
+    "all": []
+  },
+  "Nanoscale ropes": {
+    "any": [
+      "Acoustic nanotube technology"
+    ],
+    "all": [
+      "Cable-Stayed Bridge"
+    ]
+  },
+  "Astral Resilience": {
+    "any": [
+      "Infinite Aquifers"
+    ],
+    "all": []
+  },
+  "Dual Harmonization": {
+    "any": [
+      "Cosmic Alchemy"
+    ],
+    "all": []
+  },
+  "Focused Conversion": {
+    "any": [
+      "Cosmic Alchemy"
+    ],
+    "all": []
+  },
+  "Starlit Oasis": {
+    "any": [
+      "Infinite Aquifers"
+    ],
+    "all": []
+  },
+  "Surgical Robots": {
+    "any": [
+      "Nanoscale ropes"
+    ],
+    "all": [
+      "Medical Ethics"
+    ]
+  },
+  "Celestial Endurance": {
+    "any": [
+      "Astral Resilience"
+    ],
+    "all": []
+  },
+  "Build Police Station": [
+    "Law Enforcement",
+    "Produce 1 Iron",
+    "Produce 1 Plank",
+    "Produce 1 Brick"
+  ],
+  "Build Cement Factory": [
+    "Cement Mixing",
+    "Produce 1 Iron",
+    "Produce 1 Glass",
+    "Produce 1 Plank",
+    "Produce 1 Brick"
+  ],
+  "Build Garage": [
+    "Carriage House",
+    "Produce 1 Iron",
+    "Produce 1 Cement",
+    "Produce 1 Glass",
+    "Produce 1 Plank"
+  ],
+  "Build Barracks": [
+    "Blacksmith",
+    "Produce 1 Iron",
+    "Produce 1 Cement",
+    "Produce 1 Glass"
+  ],
+  "Build Movie Theatre": [
+    "Entertainment",
+    "Produce 1 Iron",
+    "Produce 1 Cement",
+    "Produce 1 Glass"
+  ],
+  "Build Steel Factory": [
+    "Commercialized Steelmaking",
+    "Produce 1 Iron",
+    "Produce 1 Cement",
+    "Produce 1 Glass"
+  ],
+  "Build Electronics Factory": [
+    "Electronics",
+    "Produce 1 Cement",
+    "Produce 1 Glass",
+    "Produce 1 Steel"
+  ],
+  "Build Fuel Factory": [
+    "Oil Refinement",
+    "Produce 1 Cement",
+    "Produce 1 Glass",
+    "Produce 1 Steel",
+    "Produce 1 Plank"
+  ],
+  "Build Plastic Factory": [
+    "Plastic",
+    "Produce 1 Cement",
+    "Produce 1 Glass",
+    "Produce 1 Steel",
+    "Produce 1 Electronics"
+  ],
+  "Build Chemical Factory": [
+    "Modern Chemistry",
+    "Produce 1 Cement",
+    "Produce 1 Glass",
+    "Produce 1 Steel",
+    "Produce 1 Electronics"
+  ],
+  "Build Airport": [
+    "Aerial Commerce",
+    "Produce 1 Glass",
+    "Produce 1 Steel",
+    "Produce 1 Electronics",
+    "Produce 1 Plastic"
+  ],
+  "Build Drone Factory": [
+    "Nuggetoid Factory",
+    "Produce 1 Steel",
+    "Produce 1 Electronics",
+    "Produce 1 Plastic"
+  ],
+  "Build Observatory": [
+    "Active Optics",
+    "Produce 1 Glass",
+    "Produce 1 Steel",
+    "Produce 1 Electronics",
+    "Produce 1 Plastic"
+  ],
+  "Build Cosmodrome": [
+    "Aerospace",
+    "Produce 1 Steel",
+    "Produce 1 Electronics",
+    "Produce 1 Plastic"
+  ],
+  "Produce 1 Chemicals": [
+    "Build Chemical Factory"
+  ],
+  "Produce 10 Chemicals": [
+    "Build Chemical Factory"
+  ],
+  "Produce 20 Chemicals": [
+    "Build Chemical Factory"
+  ],
+  "Produce 50 Chemicals": [
+    "Build Chemical Factory"
+  ],
+  "Produce 75 Chemicals": [
+    "Build Chemical Factory"
+  ],
+  "Produce 100 Chemicals": [
+    "Build Chemical Factory"
+  ],
+  "Produce 1 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 10 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 25 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 40 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 75 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 100 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 150 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 1 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 5 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 10 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 25 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 50 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 75 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 100 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 150 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 1 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 5 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 10 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 25 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 50 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 100 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 200 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 350 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 500 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 1 Cement": [
+    "Build Cement Factory"
+  ],
+  "Produce 10 Cement": [
+    "Build Cement Factory"
+  ],
+  "Produce 25 Cement": [
+    "Build Cement Factory"
+  ],
+  "Produce 500 Cement": [
+    "Build Cement Factory"
+  ],
+  "Produce 750 Cement": [
+    "Build Cement Factory"
+  ],
+  "Produce 1 Glass": [
+    "Build Glass Factory"
+  ],
+  "Produce 3 Glass": [
+    "Build Glass Factory"
+  ],
+  "Produce 10 Glass": [
+    "Build Glass Factory"
+  ],
+  "Produce 25 Glass": [
+    "Build Glass Factory"
+  ],
+  "Produce 50 Glass": [
+    "Build Glass Factory"
+  ],
+  "Produce 75 Glass": [
+    "Build Glass Factory"
+  ],
+  "Produce 500 Glass": [
+    "Build Glass Factory"
+  ],
+  "Produce 750 Glass": [
+    "Build Glass Factory"
+  ],
+  "Produce 1 Oil": [
+    "Build Oil Jack"
+  ],
+  "Produce 15 Oil": [
+    "Build Oil Jack"
+  ],
+  "Produce 50 Oil": [
+    "Build Oil Jack"
+  ],
+  "Produce 100 Oil": [
+    "Build Oil Jack"
+  ],
+  "Produce 150 Oil": [
+    "Build Oil Jack"
+  ],
+  "Produce 750 Oil": [
+    "Build Oil Jack"
+  ],
+  "Produce 1 Gas": [
+    "Build Gas Mine"
+  ],
+  "Produce 25 Gas": [
+    "Build Gas Mine"
+  ],
+  "Produce 75 Gas": [
+    "Build Gas Mine"
+  ],
+  "Produce 150 Gas": [
+    "Build Gas Mine"
+  ],
+  "Produce 250 Gas": [
+    "Build Gas Mine"
+  ],
+  "Produce 1500 Gas": [
+    "Build Gas Mine"
+  ],
+  "Produce 1 Iron": [
+    "Build Metal Mine"
+  ],
+  "Produce 5 Iron": [
+    "Build Metal Mine"
+  ],
+  "Produce 10 Iron": [
+    "Build Metal Mine"
+  ],
+  "Produce 25 Iron": [
+    "Build Metal Mine"
+  ],
+  "Produce 50 Iron": [
+    "Build Metal Mine"
+  ],
+  "Produce 100 Iron": [
+    "Build Metal Mine"
+  ],
+  "Produce 150 Iron": [
+    "Build Metal Mine"
+  ],
+  "Produce 1 Brick": [
+    "Build Stone Refinery"
+  ],
+  "Produce 5 Bricks": [
+    "Build Stone Refinery"
+  ],
+  "Produce 10 Bricks": [
+    "Build Stone Refinery"
+  ],
+  "Produce 1 Plank": [
+    "Build Wood Refinery"
+  ],
+  "Produce 5 Planks": [
+    "Build Wood Refinery"
+  ],
+  "Produce 10 Planks": [
+    "Build Wood Refinery"
+  ],
+  "Produce 1 Fuel": [
+    "Build Fuel Factory"
+  ],
+  "Produce 10 Fuel": [
+    "Build Fuel Factory"
+  ],
+  "Produce 25 Fuel": [
+    "Build Fuel Factory"
+  ],
+  "Produce 50 Fuel": [
+    "Build Fuel Factory"
+  ],
+  "Produce 100 Fuel": [
+    "Build Fuel Factory"
+  ],
+  "Produce 150 Fuel": [
+    "Build Fuel Factory"
+  ],
+  "Produce 1 Medicine": [
+    "Build Hospital"
+  ],
+  "Produce 100 Medicine": [
+    "Build Hospital"
+  ],
+  "Produce 200 Medicine": [
+    "Build Hospital"
+  ],
+  "Produce 1 Dish": [
+    "Build Eatery"
+  ],
+  "Produce 650 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 800 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 1000 Steel": [
+    "Build Steel Factory"
+  ],
+  "Produce 200 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 300 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 450 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 600 Electronics": [
+    "Build Electronics Factory"
+  ],
+  "Produce 200 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 300 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 450 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 600 Plastic": [
+    "Build Plastic Factory"
+  ],
+  "Produce 150 Chemicals": [
+    "Build Chemical Factory"
+  ],
+  "Produce 200 Chemicals": [
+    "Build Chemical Factory"
+  ],
+  "Produce 300 Chemicals": [
+    "Build Chemical Factory"
+  ],
+  "Produce 400 Chemicals": [
+    "Build Chemical Factory"
+  ],
+  "Produce 200 Fuel": [
+    "Build Fuel Factory"
+  ],
+  "Produce 300 Fuel": [
+    "Build Fuel Factory"
+  ],
+  "Produce 400 Fuel": [
+    "Build Fuel Factory"
+  ],
+  "Produce 300 Medicine": [
+    "Build Hospital"
+  ],
+  "Produce 400 Medicine": [
+    "Build Hospital"
+  ],
+  "Produce 500 Medicine": [
+    "Build Hospital"
+  ],
+  "Produce 1000 Glass": [
+    "Build Glass Factory"
+  ],
+  "Produce 1250 Glass": [
+    "Build Glass Factory"
+  ],
+  "Produce 1000 Cement": [
+    "Build Cement Factory"
+  ],
+  "Produce 1250 Cement": [
+    "Build Cement Factory"
+  ],
+  "Produce 1000 Oil": [
+    "Build Oil Jack"
+  ],
+  "Produce 1500 Oil": [
+    "Build Oil Jack"
+  ],
+  "Produce 2000 Gas": [
+    "Build Gas Mine"
+  ],
+  "Produce 2500 Gas": [
+    "Build Gas Mine"
+  ],
+  "Produce 500 Iron": [
+    "Build Metal Mine"
+  ],
+  "Produce 750 Iron": [
+    "Build Metal Mine"
+  ],
+  "Produce 1000 Iron": [
+    "Build Metal Mine"
+  ],
+  "Produce 750 Planks": [
+    "Build Wood Refinery"
+  ],
+  "Produce 1250 Planks": [
+    "Build Wood Refinery"
+  ],
+  "Produce 750 Bricks": [
+    "Build Stone Refinery"
+  ],
+  "Produce 1250 Bricks": [
+    "Build Stone Refinery"
+  ],
+  "Produce 500 Dishes": [
+    "Build Eatery"
+  ],
+  "Produce 1000 Dishes": [
+    "Build Eatery"
+  ],
+  "Build Battery": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron",
+    "Produce 1 Glass"
+  ],
+  "Build Bunker": [
+    "Produce 1 Plank",
+    "Produce 1 Brick"
+  ],
+  "Build Cattle Farm": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron",
+    "Produce 1 Glass"
+  ],
+  "Build Courier Hut": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron",
+    "Produce 1 Glass"
+  ],
+  "Build Expedition Camp": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron"
+  ],
+  "Build Gas Mine": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron"
+  ],
+  "Build Gas Power Plant": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron",
+    "Produce 1 Glass"
+  ],
+  "Build Glass Factory": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron"
+  ],
+  "Build Kinetic Generator": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron"
+  ],
+  "Build Lumber Mill": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron",
+    "Produce 1 Glass"
+  ],
+  "Build Medium Park": [
+    "Produce 1 Plank",
+    "Produce 1 Brick"
+  ],
+  "Build Metal Mine": [
+    "Produce 1 Plank",
+    "Produce 1 Brick"
+  ],
+  "Build Oil Jack": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron"
+  ],
+  "Build School": [
+    "Produce 1 Plank",
+    "Produce 1 Brick"
+  ],
+  "Build Stone Mine": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron"
+  ],
+  "Build Wind Turbine": [
+    "Produce 1 Plank",
+    "Produce 1 Brick",
+    "Produce 1 Iron"
+  ]
+}

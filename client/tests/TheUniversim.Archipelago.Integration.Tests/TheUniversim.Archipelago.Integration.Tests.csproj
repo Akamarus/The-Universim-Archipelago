@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Archipelago.MultiClient.Net" />
+    <PackageReference Include="coverlet.collector" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\TheUniversim.Archipelago.Core\TheUniversim.Archipelago.Core.csproj" />
+    <Compile Include="..\..\src\TheUniversim.Archipelago.Plugin\Connection\ArchipelagoGateway.cs"
+             Link="Connection\ArchipelagoGateway.cs" />
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+</Project>

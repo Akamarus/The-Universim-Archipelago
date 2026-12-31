@@ -1,0 +1,5 @@
+name: Player
+game: The Universim
+The Universim:
+  goal: launch_rocket
+  pacing: sync

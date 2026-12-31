@@ -1,0 +1,16 @@
+name: Player
+game: The Universim
+description: Electrified Settlement
+The Universim:
+  accessibility: full
+  progression_balancing: 50
+  research_percent: 10
+  research_cap: 20
+  research_floor: 2
+  construction: 500
+  gathering: 300
+  refining: 300
+  maturation: 300
+  movement: 200
+  decay: 50
+  faith: 300

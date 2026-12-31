@@ -1,0 +1,943 @@
+[
+  {
+    "id": 35273272,
+    "ap_name": "Aero-Infusion",
+    "game_id": "Aero-Infusion",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273273,
+    "ap_name": "Transportation Pods",
+    "game_id": "Transportation Pods",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273274,
+    "ap_name": "Cloud Seeding",
+    "game_id": "Cloud Seeding",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273275,
+    "ap_name": "Cryogenic Distillation",
+    "game_id": "Cryogenic Distillation",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273276,
+    "ap_name": "Hydraulic Fracturing",
+    "game_id": "Hydraulic Fracturing",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273277,
+    "ap_name": "Hyperspace Propulsion",
+    "game_id": "Hyperspace Propulsion",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273278,
+    "ap_name": "Multilayer filter stacking",
+    "game_id": "Multilayer filter stacking",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273279,
+    "ap_name": "Acoustic nanotube technology",
+    "game_id": "Acoustic nanotube technology",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273280,
+    "ap_name": "Minister of Environment",
+    "game_id": "Minister of Environment",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273281,
+    "ap_name": "Minister of Space",
+    "game_id": "Minister of Space",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273282,
+    "ap_name": "Remnant Recovery Protocol",
+    "game_id": "Remnant Recovery Protocol",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273283,
+    "ap_name": "Cosmic Alchemy",
+    "game_id": "Cosmic Alchemy",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273284,
+    "ap_name": "Infinite Aquifers",
+    "game_id": "Infinite Aquifers",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273285,
+    "ap_name": "Nanoscale ropes",
+    "game_id": "Nanoscale ropes",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273286,
+    "ap_name": "Astral Resilience",
+    "game_id": "Astral Resilience",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273287,
+    "ap_name": "Dual Harmonization",
+    "game_id": "Dual Harmonization",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273288,
+    "ap_name": "Focused Conversion",
+    "game_id": "Focused Conversion",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273289,
+    "ap_name": "Starlit Oasis",
+    "game_id": "Starlit Oasis",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273290,
+    "ap_name": "Surgical Robots",
+    "game_id": "Surgical Robots",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273291,
+    "ap_name": "Celestial Endurance",
+    "game_id": "Celestial Endurance",
+    "category": "research",
+    "detector": "research_completed",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273053",
+      "reward.35273056",
+      "reward.35273058",
+      "reward.35273146",
+      "reward.35273165",
+      "reward.35273170",
+      "reward.35273182"
+    ]
+  },
+  {
+    "id": 35273292,
+    "ap_name": "Reach 60 Nuggets",
+    "game_id": "60",
+    "category": "population",
+    "detector": "population_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273018"
+    ]
+  },
+  {
+    "id": 35273293,
+    "ap_name": "Reach 75 Nuggets",
+    "game_id": "75",
+    "category": "population",
+    "detector": "population_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273018"
+    ]
+  },
+  {
+    "id": 35273294,
+    "ap_name": "Reach 90 Nuggets",
+    "game_id": "90",
+    "category": "population",
+    "detector": "population_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273018"
+    ]
+  },
+  {
+    "id": 35273295,
+    "ap_name": "Reach 100 Nuggets",
+    "game_id": "100",
+    "category": "population",
+    "detector": "population_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273018"
+    ]
+  },
+  {
+    "id": 35273300,
+    "ap_name": "Reach 50 Adult Nuggets",
+    "game_id": "Adults:50",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273018"
+    ]
+  },
+  {
+    "id": 35273301,
+    "ap_name": "Reach 100 Adult Nuggets",
+    "game_id": "Adults:100",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273018"
+    ]
+  },
+  {
+    "id": 35273303,
+    "ap_name": "Reach 50 Believers",
+    "game_id": "Believers:50",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273018"
+    ]
+  },
+  {
+    "id": 35273304,
+    "ap_name": "Reach 100 Believers",
+    "game_id": "Believers:100",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273018"
+    ]
+  },
+  {
+    "id": 35273306,
+    "ap_name": "Reach 75 Finished Buildings",
+    "game_id": "Buildings:75",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273018"
+    ]
+  },
+  {
+    "id": 35273307,
+    "ap_name": "Reach 125 Finished Buildings",
+    "game_id": "Buildings:125",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273018"
+    ]
+  },
+  {
+    "id": 35273308,
+    "ap_name": "First Generator Output",
+    "game_id": "Generated:1",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "stone",
+    "requires": [
+      "reward.35273058"
+    ]
+  },
+  {
+    "id": 35273321,
+    "ap_name": "Water Pump - Upgrade 3",
+    "game_id": "UpgradePump:3",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273035",
+      "reward.35273131",
+      "reward.35273171"
+    ]
+  },
+  {
+    "id": 35273322,
+    "ap_name": "Water Pump - Upgrade 4",
+    "game_id": "UpgradePump:4",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273035",
+      "reward.35273131",
+      "reward.35273171",
+      "reward.35273279"
+    ]
+  },
+  {
+    "id": 35273323,
+    "ap_name": "Well - Upgrade 2",
+    "game_id": "UpgradeWell:2",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273003",
+      "reward.35273131",
+      "reward.35273171"
+    ]
+  },
+  {
+    "id": 35273324,
+    "ap_name": "Well - Upgrade 3",
+    "game_id": "UpgradeWell:3",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273003",
+      "reward.35273131",
+      "reward.35273171",
+      "reward.35273279"
+    ]
+  },
+  {
+    "id": 35273325,
+    "ap_name": "Farm - Upgrade 3",
+    "game_id": "UpgradeFarm:3",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273018",
+      "reward.35273046",
+      "reward.35273157",
+      "reward.35273199"
+    ]
+  },
+  {
+    "id": 35273326,
+    "ap_name": "Warehouse - Upgrade 3",
+    "game_id": "UpgradeWarehouse:3",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273011",
+      "reward.35273045",
+      "reward.35273145",
+      "reward.35273192"
+    ]
+  },
+  {
+    "id": 35273327,
+    "ap_name": "Hospital - Upgrade 3",
+    "game_id": "UpgradeHospital:3",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273010",
+      "reward.35273042",
+      "reward.35273158",
+      "reward.35273193"
+    ]
+  },
+  {
+    "id": 35273328,
+    "ap_name": "Fishing Pier - Upgrade 3",
+    "game_id": "UpgradeFisherPier:3",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273005",
+      "reward.35273033",
+      "reward.35273136",
+      "reward.35273194"
+    ]
+  },
+  {
+    "id": 35273329,
+    "ap_name": "Engineers Hut - Upgrade 3",
+    "game_id": "UpgradeConstructorsHut:3",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273007",
+      "reward.35273037",
+      "reward.35273151",
+      "reward.35273205"
+    ]
+  },
+  {
+    "id": 35273330,
+    "ap_name": "Battery - Upgrade 1",
+    "game_id": "UpgradePowerBattery:1",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273035",
+      "reward.35273053",
+      "reward.35273058",
+      "reward.35273198"
+    ]
+  },
+  {
+    "id": 35273331,
+    "ap_name": "Gas Mine - Upgrade 1",
+    "game_id": "UpgradeGasMine:1",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "space",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273035",
+      "reward.35273044",
+      "reward.35273276"
+    ]
+  },
+  {
+    "id": 35273332,
+    "ap_name": "Wood Refinery - Upgrade 1",
+    "game_id": "UpgradeWoodRefinery:1",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273023",
+      "reward.35273166"
+    ]
+  },
+  {
+    "id": 35273333,
+    "ap_name": "Stone Refinery - Upgrade 1",
+    "game_id": "UpgradeStoneRefinery:1",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273023",
+      "reward.35273168"
+    ]
+  },
+  {
+    "id": 35273334,
+    "ap_name": "Glass Factory - Upgrade 1",
+    "game_id": "UpgradeGlassFactory:1",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273035",
+      "reward.35273053",
+      "reward.35273197"
+    ]
+  },
+  {
+    "id": 35273335,
+    "ap_name": "School - Upgrade 1",
+    "game_id": "UpgradeUniversity:1",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "modern",
+    "requires": [
+      "reward.35273001",
+      "reward.35273002",
+      "reward.35273003",
+      "reward.35273005",
+      "reward.35273007",
+      "reward.35273023",
+      "reward.35273030",
+      "reward.35273175"
+    ]
+  },
+  {
+    "id": 35273336,
+    "ap_name": "Town Hall - Upgrade 1",
+    "game_id": "UpgradeEmploymentCenter:1",
+    "category": "civilization",
+    "detector": "civilization_threshold",
+    "era": "medieval",
+    "requires": [
+      "reward.35273001",
+      "reward.35273015",
+      "reward.35273142"
+    ]
+  }
+]

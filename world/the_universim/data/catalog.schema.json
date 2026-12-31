@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Akamarus/TheUniversim-Archipelago/catalog.schema.json",
+  "title": "The Universim Archipelago progression catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "catalog_version",
+    "game",
+    "id_status",
+    "capabilities",
+    "items",
+    "locations"
+  ],
+  "properties": {
+    "catalog_version": {
+      "const": 1
+    },
+    "game": {
+      "const": "The Universim"
+    },
+    "id_status": {
+      "enum": ["provisional", "frozen"]
+    },
+    "capabilities": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$"
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          { "$ref": "#/$defs/addressable_item" },
+          { "$ref": "#/$defs/event_item" }
+        ]
+      }
+    },
+    "locations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          { "$ref": "#/$defs/addressable_location" },
+          { "$ref": "#/$defs/event_location" }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "positive_id": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "ap_name": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "[^0-9]"
+    },
+    "classification": {
+      "enum": [
+        "progression",
+        "progression_skip_balancing",
+        "progression_useful",
+        "useful",
+        "filler",
+        "trap"
+      ]
+    },
+    "release_tier": {
+      "enum": ["prototype", "mvp", "full"]
+    },
+    "era": {
+      "enum": ["stone", "medieval", "modern", "space", "any"]
+    },
+    "category": {
+      "enum": [
+        "research",
+        "building",
+        "population",
+        "quest",
+        "expedition",
+        "space",
+        "launch",
+        "event"
+      ]
+    },
+    "detector": {
+      "enum": [
+        "research_completed",
+        "building_completed",
+        "population_threshold",
+        "quest_completed",
+        "expedition_completed",
+        "launch_completed",
+        "generation_event"
+      ]
+    },
+    "addressable_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "id",
+        "ap_name",
+        "classification",
+        "capability",
+        "progressive_level",
+        "pool_count",
+        "duplicate_behavior",
+        "release_tier"
+      ],
+      "properties": {
+        "kind": { "const": "addressable" },
+        "id": { "$ref": "#/$defs/positive_id" },
+        "ap_name": { "$ref": "#/$defs/ap_name" },
+        "classification": { "$ref": "#/$defs/classification" },
+        "capability": { "type": "string", "minLength": 1 },
+        "progressive_level": { "type": "integer", "minimum": 1 },
+        "pool_count": { "type": "integer", "minimum": 1 },
+        "duplicate_behavior": {
+          "enum": ["no_effect", "stack", "progressive", "convert_to_filler"]
+        },
+        "release_tier": { "$ref": "#/$defs/release_tier" }
+      }
+    },
+    "event_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "id", "ap_name", "classification", "release_tier"],
+      "properties": {
+        "kind": { "const": "event" },
+        "id": { "type": "null" },
+        "ap_name": { "$ref": "#/$defs/ap_name" },
+        "classification": { "$ref": "#/$defs/classification" },
+        "release_tier": { "$ref": "#/$defs/release_tier" }
+      }
+    },
+    "addressable_location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "id",
+        "ap_name",
+        "category",
+        "era",
+        "game_id",
+        "detector",
+        "requires",
+        "release_tier"
+      ],
+      "properties": {
+        "kind": { "const": "addressable" },
+        "id": { "$ref": "#/$defs/positive_id" },
+        "ap_name": { "$ref": "#/$defs/ap_name" },
+        "category": { "$ref": "#/$defs/category" },
+        "era": { "$ref": "#/$defs/era" },
+        "game_id": { "type": "string", "minLength": 1 },
+        "detector": { "$ref": "#/$defs/detector" },
+        "requires": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "release_tier": { "$ref": "#/$defs/release_tier" }
+      }
+    },
+    "event_location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "id",
+        "ap_name",
+        "category",
+        "era",
+        "detector",
+        "requires",
+        "release_tier"
+      ],
+      "properties": {
+        "kind": { "const": "event" },
+        "id": { "type": "null" },
+        "ap_name": { "$ref": "#/$defs/ap_name" },
+        "category": { "$ref": "#/$defs/category" },
+        "era": { "$ref": "#/$defs/era" },
+        "detector": { "const": "generation_event" },
+        "requires": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "release_tier": { "$ref": "#/$defs/release_tier" }
+      }
+    }
+  }
+}

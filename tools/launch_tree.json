@@ -1,0 +1,370 @@
+{
+  "Tudor Architecture": [
+    "Tudor Architecture",
+    15
+  ],
+  "Blacksmith": [
+    "Blacksmith",
+    16
+  ],
+  "Hydrology": [
+    "Hydrology",
+    16
+  ],
+  "Round Cogs": [
+    "Round Cogs",
+    16
+  ],
+  "Telescopic Lenses": [
+    "Telescopic Lenses",
+    16
+  ],
+  "Archimedean Screw": [
+    "Archimedean Screw",
+    17
+  ],
+  "Couriers": [
+    "Couriers",
+    17
+  ],
+  "Fishing Nets": [
+    "Fishing Nets",
+    17
+  ],
+  "Hunting Lodge": [
+    "Wildlife management",
+    17
+  ],
+  "Logging": [
+    "Logging",
+    17
+  ],
+  "Water Purification": [
+    "Water Purification",
+    17
+  ],
+  "Flint daggers": [
+    "Flint Daggers",
+    18
+  ],
+  "Fortification": [
+    "Fortifications",
+    18
+  ],
+  "Government": [
+    "Government",
+    18
+  ],
+  "Heavy Lifting": [
+    "Heavy Lifting",
+    18
+  ],
+  "Nugg Express": [
+    "The Nugg Express",
+    18
+  ],
+  "Organized Storage": [
+    "Organized Storage",
+    18
+  ],
+  "Cement Mixing": [
+    "Cement Mixing",
+    19
+  ],
+  "Ministry of Defense": [
+    "Ministry of Defense",
+    19
+  ],
+  "Ministry of Energy": [
+    "Ministry of Energy",
+    19
+  ],
+  "Power Naps": [
+    "Power Naps",
+    19
+  ],
+  "Law Enforcement": [
+    "Law Enforcement",
+    20
+  ],
+  "Engineering": [
+    "Engineering",
+    22
+  ],
+  "Carriage House": [
+    "Carriage House",
+    23
+  ],
+  "Corbel Arch": [
+    "Corbel Arch",
+    23
+  ],
+  "Ministry of Engineering": [
+    "Ministry of Architecture",
+    23
+  ],
+  "Domestication": [
+    "Domestication",
+    24
+  ],
+  "Gunpowder": [
+    "Gunpowder",
+    24
+  ],
+  "Pestecides & Fertilizer": [
+    "Pesticides & Fertilizer",
+    24
+  ],
+  "Medical Enlightenment": [
+    "Medical Enlightenment",
+    25
+  ],
+  "Entertainment": [
+    "Entertainment",
+    26
+  ],
+  "Graveyards": [
+    "Graveyards",
+    26
+  ],
+  "Penicillin": [
+    "Penicillin",
+    26
+  ],
+  "Industrialisation": [
+    "Industrialisation",
+    27
+  ],
+  "Ministry of Entertainment": [
+    "Ministry of Entertainment",
+    27
+  ],
+  "Ministry of Health": [
+    "Ministry of Health",
+    27
+  ],
+  "Commercialized Steelmaking": [
+    "Commercialized Steelmaking",
+    28
+  ],
+  "Autonomous Sawmill": [
+    "Autonomous Sawmill",
+    29
+  ],
+  "Cement": [
+    "Cement",
+    29
+  ],
+  "Mechanized Stone Processing": [
+    "Mechanized Stone Processing",
+    29
+  ],
+  "Cable-Stayed Bridge": [
+    "Cable-Stayed Bridge",
+    30
+  ],
+  "Electronics": [
+    "Electronics",
+    30
+  ],
+  "Aerodynamic Modelling": [
+    "Aerodynamic Modelling",
+    31
+  ],
+  "Waterworks & Boreholes": [
+    "Waterworks & Boreholes",
+    31
+  ],
+  "Wireless Telegraphy": [
+    "Wireless Telegraphy",
+    31
+  ],
+  "Police Radio": [
+    "Police Radio",
+    32
+  ],
+  "Surface-To-Air missles (SAM)": [
+    "Surface-to-Air Missiles (SAM)",
+    32
+  ],
+  "Tertiary Education": [
+    "Tertiary Education",
+    33
+  ],
+  "Digital Administration": [
+    "Digital Administration",
+    34
+  ],
+  "Ministry of Education": [
+    "Ministry of Education",
+    34
+  ],
+  "Modern Chemistry": [
+    "Modern Chemistry",
+    34
+  ],
+  "Distribution Logistics": [
+    "Distribution Logistics",
+    35
+  ],
+  "Oil Refinement": [
+    "Oil Refinement",
+    35
+  ],
+  "Phlogiston Theory": [
+    "Phlogiston Theory",
+    35
+  ],
+  "Plastic Factory": [
+    "Plastic",
+    35
+  ],
+  "Fire Retardant Materials": [
+    "Fire Retardant Materials",
+    36
+  ],
+  "Gene Splicing": [
+    "Gene Splicing",
+    36
+  ],
+  "Modern Warfare": [
+    "Modern Warfare",
+    36
+  ],
+  "Thermal Intervention": [
+    "Thermal Intervention",
+    36
+  ],
+  "Garage": [
+    "Garage",
+    37
+  ],
+  "Military Vehicles": [
+    "Military Vehicles",
+    37
+  ],
+  "Nitroglycerin": [
+    "Nitroglycerin",
+    37
+  ],
+  "Conveyor Belts": [
+    "Conveyor Belts",
+    38
+  ],
+  "Fortified Bunker": [
+    "Fortified Bunker",
+    38
+  ],
+  "Capacity Planning": [
+    "Capacity Planning",
+    39
+  ],
+  "Medical Ethics": [
+    "Medical Ethics",
+    39
+  ],
+  "Motorized Running Wheel": [
+    "Motorized Running Wheel",
+    39
+  ],
+  "Motorization": [
+    "Motorization",
+    40
+  ],
+  "Vibro Blade": [
+    "Vibro Blade",
+    40
+  ],
+  "Factory Farming": [
+    "Factory Farming",
+    41
+  ],
+  "Glass Factory": [
+    "Glass Factory",
+    41
+  ],
+  "Lithium-ion Battery": [
+    "Lithium-ion Battery",
+    41
+  ],
+  "Hydroponics": [
+    "Hydroponics",
+    42
+  ],
+  "Business Revamp": [
+    "Business Revamp",
+    44
+  ],
+  "Cineplex": [
+    "Cineplex",
+    45
+  ],
+  "Delicates": [
+    "Delicacies",
+    45
+  ],
+  "Modern entertainment": [
+    "Gaseous Locomotion",
+    45
+  ],
+  "Unabtanium Studies": [
+    "Unobtanium Studies",
+    45
+  ],
+  "Aerospace Engineering": [
+    "Aerospace Engineering",
+    46
+  ],
+  "Nuggetoid Factory": [
+    "Nuggetoid Factory",
+    46
+  ],
+  "Active Optics": [
+    "Active Optics",
+    47
+  ],
+  "Aerial Commerce": [
+    "Aerial Commerce",
+    47
+  ],
+  "Builder Bot Unlock": [
+    "Builder Bot",
+    47
+  ],
+  "Nuggetoid Research 1": [
+    "INM- B#1",
+    47
+  ],
+  "Pneumatic Tubes": [
+    "Pneumatic Tubes",
+    47
+  ],
+  "Astral Lens  Enhancement": [
+    "Astral Lens Enhancement",
+    48
+  ],
+  "Luminar Insight Module": [
+    "Luminar Insight Module",
+    48
+  ],
+  "Lunar Colony": [
+    "Lunar Colony",
+    48
+  ],
+  "Precision Targeting Systems": [
+    "Precision Targeting Systems",
+    48
+  ],
+  "Aero Space": [
+    "Aerospace",
+    49
+  ],
+  "Planetery Engineering": [
+    "Planetary Engineering",
+    50
+  ],
+  "Atmospheric Water Harvester": [
+    "Atmospheric Water Harvester",
+    51
+  ]
+}

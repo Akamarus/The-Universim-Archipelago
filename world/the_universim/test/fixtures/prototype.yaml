@@ -1,0 +1,12 @@
+name: Universim Prototype
+description: The Universim one-check prototype generation fixture
+game: The Universim
+The Universim:
+  progression_balancing: 50
+  accessibility: items
+  start_inventory: {}
+  start_hints: []
+  start_location_hints: []
+  exclude_locations: []
+  priority_locations: []
+  item_links: []

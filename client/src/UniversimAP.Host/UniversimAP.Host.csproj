@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../TheUniversim.Archipelago.Core/TheUniversim.Archipelago.Core.csproj"/>
+    <PackageReference Include="Archipelago.MultiClient.Net"/>
+    <Compile Include="../TheUniversim.Archipelago.Plugin/Connection/*.cs"/>
+  </ItemGroup>
+</Project>
