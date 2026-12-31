@@ -52,7 +52,7 @@ internal sealed partial class ClientCompositionRoot
         text.normal.textColor=Color.white;
         GUI.Label(new Rect(x+15,23,width-100,25),"ARCHIPELAGO   /   Settings",text);
         if(GUI.Button(new Rect(x+width-76,21,62,27),"Done")) _settingsOpen=false;
-        _settingsTab=GUI.Toolbar(new Rect(x+14,57,width-28,28),_settingsTab,new[]{"Preferences","Keys","Room rates"});
+        _settingsTab=GUI.Toolbar(new Rect(x+14,57,width-28,28),_settingsTab,new[]{"Preferences","Keys","Room rates","EnergyLink"});
         float y=96;
         bool Row(string label,string value)
         {
@@ -105,6 +105,19 @@ internal sealed partial class ClientCompositionRoot
                 _bindings.Value=string.Join(",",_keys.Select(n=>Choices[n].ToString()));
             }
             GUI.Label(new Rect(x+15,y+36,width-30,48),"Click to cycle through unused AP keys. Esc closes settings.",text);
+        }
+        else if (_settingsTab==3)
+        {
+            if (_play != null && _play.Online && _worldEpoch.IsActive)
+            {
+                if (Row("Automatic sharing",_play.EnergyEnabled ? "On" : "Off"))
+                    _play.EnergyEnabled = !_play.EnergyEnabled;
+            }
+            else GUI.Label(new Rect(x+15,y,width-30,32),"Connect and load your planet to enable.",text);
+            GUI.Label(new Rect(x+15,y+40,width-30,260),
+                "Share battery power with your AP team this session. Requires a working battery and your own first generator output.\n\n"+
+                "Above 80%   Send surplus\nBelow 20%   Request power\nLimit   100 units per 10 seconds per town\n1 unit = 1 MJ\n\n"+
+                (_play?.EnergyStatus ?? "Off"),text);
         }
         else
         {

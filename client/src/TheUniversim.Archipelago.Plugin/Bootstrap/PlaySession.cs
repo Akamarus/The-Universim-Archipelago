@@ -124,7 +124,7 @@ internal sealed partial class ClientCompositionRoot
     }
 
     // Every activation owns its callbacks. Old network events cannot enter another world.
-    private sealed class PlaySession : IDisposable
+    private sealed partial class PlaySession : IDisposable
     {
         private readonly ClientCompositionRoot _owner;
         private readonly ConcurrentQueue<Action> _events = new ConcurrentQueue<Action>();
@@ -464,6 +464,16 @@ internal sealed partial class ClientCompositionRoot
             _next = DateTime.UtcNow.AddSeconds(1);
             Capture();
             if(!_online) return;
+            if (EnergyEnabled)
+            {
+                try { TickEnergy(); }
+                catch (Exception ex)
+                {
+                    EnergyEnabled = false;
+                    _owner.Notice("EnergyLink stopped. Check the client log.");
+                    _owner._log.LogWarning("EnergyLink stopped: " + ex.Message);
+                }
+            }
             Render();
             var pending = _rules.Reached.Except(_checked).ToArray();
             bool goal = !_goal && _rules.Goal;

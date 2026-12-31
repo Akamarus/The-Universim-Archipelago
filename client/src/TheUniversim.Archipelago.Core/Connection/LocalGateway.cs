@@ -8,7 +8,7 @@ public sealed class LocalGateway : IDisposable
     private readonly string _path, _seed;
     private readonly BlockingCollection<string> _queue=new();
     private readonly ConcurrentDictionary<int,string> _names=new();
-    private readonly ConcurrentDictionary<int,TaskCompletionSource<bool>> _pending=new();
+    private readonly ConcurrentDictionary<int,TaskCompletionSource<long>> _pending=new();
     private readonly CancellationTokenSource _stop=new();
     private int _serial;
     private long _epoch;
@@ -113,27 +113,29 @@ public sealed class LocalGateway : IDisposable
             case "items": InventoryChanged?.Invoke(Items(a[1])); break;
             case "checked": CheckedLocationsChanged?.Invoke(Wire.Ids(a[1])); break;
             case "sent": SentToPlayer?.Invoke(long.Parse(a[1]),a[2],a[3]); break;
-            case "ok": case "failed":
+            case "energy": case "ok": case "failed":
                 if(_pending.TryRemove(int.Parse(a[1]),out var p))
                 {
-                    if(a[0]=="ok") p.TrySetResult(true);
+                    if(a[0]=="energy") p.TrySetResult(long.Parse(a[2]));
+                    else if(a[0]=="ok") p.TrySetResult(0);
                     else p.TrySetException(new IOException("AP send failed"));
                 }
                 break;
         }
     }
-    private async Task Send(string cmd,string data,CancellationToken token)
+    public Task<long> ExchangeEnergyAsync(long epoch,long joules,CancellationToken token)=>Send("energy",joules.ToString(),token,epoch);
+    private async Task<long> Send(string cmd,string data,CancellationToken token,long epoch=0)
     {
         var id=Interlocked.Increment(ref _serial);
-        var p=new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+        var p=new TaskCompletionSource<long>(TaskCreationOptions.RunContinuationsAsynchronously);
         _pending[id]=p;
         try
         {
             using var timeout=CancellationTokenSource.CreateLinkedTokenSource(token);
             timeout.CancelAfter(15000);
             using var cancel=timeout.Token.Register(()=>p.TrySetCanceled());
-            _queue.Add(Wire.Pack(cmd,data,id),token);
-            await p.Task.ConfigureAwait(false);
+            _queue.Add(cmd=="energy"?Wire.Pack(cmd,data,id,epoch):Wire.Pack(cmd,data,id),token);
+            return await p.Task.ConfigureAwait(false);
         }
         finally { _pending.TryRemove(id,out _); }
     }

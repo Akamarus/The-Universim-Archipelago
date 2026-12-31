@@ -32,10 +32,25 @@ _ = Task.Run(async ()=>{
     try { await controller.ConnectAsync(request,CancellationToken.None); }
     catch(Exception) { Emit("initialFailure"); }
 });
+async Task Exchange(string[] message)
+{
+    try
+    {
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(8));
+        long delta = await gateway.ExchangeEnergyAsync(long.Parse(message[3]),long.Parse(message[1]),timeout.Token);
+        Emit("energy",message[2],delta);
+    }
+    catch(Exception) { Emit("failed",message[2]); }
+}
 while(Console.ReadLine() is string line)
 {
     var msg=Wire.Read(line);
     if(msg[0]=="quit") break;
+    if(msg[0]=="energy")
+    {
+        _ = Exchange(msg);
+        continue;
+    }
     try
     {
         using var deadline=new CancellationTokenSource(TimeSpan.FromSeconds(10));

@@ -302,6 +302,48 @@ public sealed class ArchipelagoGateway : IArchipelagoGateway, IDisposable
             cancellationToken).ConfigureAwait(false);
     }
 
+    // Positive joules donate. A withdrawal only credits the actual server-side delta.
+    public async Task<long> ExchangeEnergyAsync(long epoch, long joules, CancellationToken token)
+    {
+        if (joules == 0 || joules < -100_000_000 || joules > 100_000_000)
+            throw new ArgumentOutOfRangeException(nameof(joules));
+        ArchipelagoSession session;
+        lock (_sync)
+        {
+            session = RequireAuthenticatedSession();
+            if (_stateMachine.Current.SessionEpoch != epoch) throw new InvalidOperationException();
+        }
+        string key = "EnergyLink" + session.ConnectionInfo.Team;
+        string nonce = Guid.NewGuid().ToString("N");
+        var reply = new TaskCompletionSource<long>(TaskCreationOptions.RunContinuationsAsynchronously);
+        void Receive(ArchipelagoPacketBase packet)
+        {
+            if (packet is not SetReplyPacket result || result.Key != key) return;
+            // MultiClient ships a different JToken assembly identity. Use the wire
+            // names here so Unity and the helper can both keep Newtonsoft 13.
+            var data = Newtonsoft.Json.Linq.JObject.FromObject(result);
+            if (data["universim_request"]?.ToString() != nonce) return;
+            if (!long.TryParse(data["original_value"]?.ToString(), out long before) || before < 0 ||
+                !long.TryParse(data["value"]?.ToString(), out long after) || after < 0 ||
+                after - before != Math.Max(-before, joules))
+                reply.TrySetException(new InvalidDataException("Unexpected EnergyLink balance."));
+            else reply.TrySetResult(after - before);
+        }
+        var operations = new List<object> { new { operation = "add", value = joules } };
+        if (joules < 0) operations.Add(new { operation = "max", value = 0 });
+        var request = Newtonsoft.Json.Linq.JObject.FromObject(new {
+            key, @default = 0, want_reply = true, universim_request = nonce, operations
+        }).ToObject<SetPacket>()!;
+        session.Socket.PacketReceived += Receive;
+        try
+        {
+            token.ThrowIfCancellationRequested();
+            await AwaitWithCancellation(session.Socket.SendPacketAsync(request), token).ConfigureAwait(false);
+            return await AwaitWithCancellation(reply.Task, token).ConfigureAwait(false);
+        }
+        finally { session.Socket.PacketReceived -= Receive; }
+    }
+
     public void Dispose()
     {
         if (_disposed)

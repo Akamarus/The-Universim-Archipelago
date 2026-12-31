@@ -65,6 +65,34 @@ public sealed class TransportIntegrationTests
     }
 
     [Fact]
+    public async Task Energy_link_uses_team_and_matches_only_its_own_reply()
+    {
+        await using var server = await LoopbackArchipelagoServer.StartAsync();
+        using var gateway = new ArchipelagoGateway(new Version(0, 1, 0), _ => { }, _ => { });
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+        long epoch = -1;
+        gateway.StateChanged += state => epoch = state.SessionEpoch;
+        await gateway.ConnectAsync(RequestFor(server, password: ""), timeout.Token);
+        await Assert.ThrowsAsync<InvalidOperationException>(() =>
+            gateway.ExchangeEnergyAsync(epoch - 1, 1, timeout.Token));
+        var transfer = gateway.ExchangeEnergyAsync(epoch, -10_000_000, timeout.Token);
+        var packet = await server.EnergyPacket.Task.WaitAsync(timeout.Token);
+        Assert.Equal("EnergyLink1", packet.GetProperty("key").GetString());
+        Assert.True(packet.GetProperty("want_reply").GetBoolean());
+        var operations = packet.GetProperty("operations");
+        Assert.Equal("add", operations[0].GetProperty("operation").GetString());
+        Assert.Equal(-10_000_000, operations[0].GetProperty("value").GetInt64());
+        Assert.Equal("max", operations[1].GetProperty("operation").GetString());
+        Assert.Equal(0, operations[1].GetProperty("value").GetInt64());
+        string Reply(string? id, long original) => JsonSerializer.Serialize(new[] {
+            new { cmd="SetReply", key="EnergyLink1", universim_request=id, original_value=original, value=0 }
+        });
+        await server.SendToClientAsync(Reply("other-player", 100));
+        await server.SendToClientAsync(Reply(packet.GetProperty("universim_request").GetString(), 7_750_000));
+        Assert.Equal(-7_750_000, await transfer);
+    }
+
+    [Fact]
     public async Task Changing_ports_replaces_the_transport_session()
     {
         await using var first = await LoopbackArchipelagoServer.StartAsync();
@@ -198,6 +226,7 @@ public sealed class TransportIntegrationTests
             new TaskCompletionSource<WebSocket>(TaskCreationOptions.RunContinuationsAsynchronously);
         private readonly TaskCompletionSource<string> _connectPacket =
             new TaskCompletionSource<string>(TaskCreationOptions.RunContinuationsAsynchronously);
+        public readonly TaskCompletionSource<JsonElement> EnergyPacket = new(TaskCreationOptions.RunContinuationsAsynchronously);
         private readonly object _commandsSync = new object();
         private readonly List<string> _commands = new List<string>();
 
@@ -369,6 +398,7 @@ public sealed class TransportIntegrationTests
                     if (element.TryGetProperty("cmd", out JsonElement value)
                         && value.GetString() is string command)
                     {
+                        if (command == "Set") EnergyPacket.TrySetResult(element.Clone());
                         _commands.Add(command);
                     }
                 }
