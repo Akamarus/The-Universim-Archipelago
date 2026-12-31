@@ -22,7 +22,7 @@ public sealed class PluginMetadataTests
         Assert.Equal("com.akamarus.theuniversim.archipelago", identity.ConstructorArguments[0].Value);
         Assert.Equal("The Universim Archipelago", identity.ConstructorArguments[1].Value);
 
-        Assert.Equal("0.5.3", identity.ConstructorArguments[2].Value);
+        Assert.Equal("0.5.4", identity.ConstructorArguments[2].Value);
 
         CustomAttribute process = Assert.Single(
             plugin.CustomAttributes,

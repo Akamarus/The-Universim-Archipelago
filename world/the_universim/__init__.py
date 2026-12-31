@@ -50,7 +50,7 @@ class TheUniversimWorld(World):
         return {
             "catalog_version": catalog["catalog_version"],
             "catalog_sha256": catalog_sha256(self.rocket),
-            "client_min_version": "0.5.3",
+            "client_min_version": "0.5.4",
             "release_tier": "mvp",
             "enabled_categories": ["research","building","population","production","civilization"],
             "goal": "launch_rocket" if self.rocket else "generate_electricity",

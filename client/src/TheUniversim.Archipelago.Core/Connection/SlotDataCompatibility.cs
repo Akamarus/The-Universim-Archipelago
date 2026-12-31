@@ -19,7 +19,7 @@ public sealed class SlotDataCompatibilityResult
 public static class SlotDataCompatibility
 {
     // The plugin metadata and the separate connection helper must agree.
-    public const string ClientVersion = "0.5.3";
+    public const string ClientVersion = "0.5.4";
 
     public static SlotDataCompatibilityResult Validate(
         IReadOnlyDictionary<string, object> slotData,

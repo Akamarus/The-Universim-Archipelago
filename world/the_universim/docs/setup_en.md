@@ -1,4 +1,4 @@
-# The Universim 0.5.3
+# The Universim 0.5.4
 
 Use the matching APWorld and game plugin. Connect from the Archipelago panel
 on the main menu. Wait for Connected, then start a new standard planet.
@@ -86,7 +86,7 @@ the game by itself.
   sends a check. Receive the matching item to gain the technology's benefits.
 - Complete 33 different building types. An original AP building blueprint bypasses the native
   research requirement for its building. Construction still needs materials.
-- Reach each multiple of five Nuggets through 50. In new 0.5.3 seeds,
+- Reach each multiple of five Nuggets through 50. In seeds from 0.5.3 onward,
   40, 45 and 50 Nuggets are optional checks that exclude progression
   for every player. Progression can still appear at 35 Nuggets.
 - Produce 15 resource milestones. Only output added to the producing
